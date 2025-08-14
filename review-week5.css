@@ -1,0 +1,94 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: small;
+  padding: 16px;
+  background-color: rgb(150, 150, 150);
+  gap: 16px;
+  margin-top: 0;
+}
+
+p {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.container1 {
+  display: flex;
+  justify-content: flex-start;
+    align-items: flex-start;
+  border: 4px solid pink;
+  gap: 0;
+}
+
+.container img {
+  width: 100px;
+  height: 100px;
+}
+.container2 {
+  display: flex;
+  justify-content: baseline;
+  align-items: start;
+  border: 4px solid pink;
+  padding: 16px;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.container3-column {
+  display: flex;
+  flex-direction: column;
+  justify-content:space-between;
+  align-items: flex-start;
+  border: 4px solid pink;
+  padding: 16px;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+.container-space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items:stretch;
+  border: 4px solid pink;
+  gap: 16px;
+}
+
+.container-end {
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  border: 4px solid pink;
+  padding: 16px;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.container-space-around {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 4px solid pink;
+  gap: 16px;
+}
+.container-wrap {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  border: 4px solid pink;
+  padding: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  width: 400px;
+  height: 400px;
+  align-content: center;
+  gap: 16px;
+}
+.container-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16px;
+}
+img {
+  width: 100px;
+  height: 60px;
+}
